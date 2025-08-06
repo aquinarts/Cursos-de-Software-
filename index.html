@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descubra +</title>
+  <style>
+    /* Fundo com a imagem */
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* Camada semi-transparente para contraste */
+      position: relative;
+      z-index: 0;
+    }
+
+    /* Overlay para melhorar contraste do texto */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255 255 255 / 0.75);
+      z-index: -1;
+    }
+
+    h1 {
+      text-align: center;
+      font-weight: 700;
+      color: #3b3f98; /* tom de azul alegre */
+      margin-bottom: 1rem;
+      text-shadow: 1px 1px 2px rgba(255 255 255 / 0.7);
+      font-size: 2.5rem;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      padding-bottom: 40px;
+    }
+
+    .curso {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgb(59 63 152 / 0.15);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .curso:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 40px rgb(59 63 152 / 0.3);
+    }
+
+    .curso-header {
+      flex-shrink: 0;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(59,63,152,0.25);
+      background: #e0e7ff; /* tom azul suave */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .curso-header img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+    }
+
+    .curso-content {
+      flex: 1;
+    }
+    .curso-content h2 {
+      margin: 0 0 10px 0;
+      font-weight: 600;
+      color: #2a2d82;
+      font-size: 1.5rem;
+    }
+
+    .curso-content a {
+      display: inline-block;
+      margin: 5px 10px 5px 0;
+      padding: 8px 14px;
+      background: #3b3f98;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 6px rgb(59 63 152 / 0.3);
+      transition: background-color 0.25s ease;
+    }
+    .curso-content a:hover,
+    .curso-content a:focus {
+      background: #4f53d3;
+      outline: none;
+      box-shadow: 0 6px 14px rgb(79 83 211 / 0.6);
+    }
+
+    /* Responsividade */
+    @media (max-width: 720px) {
+      .curso {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .curso-header {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 10px;
+      }
+      .curso-header img {
+        width: 60px;
+        height: 60px;
+      }
+      .curso-content h2 {
+        font-size: 1.25rem;
+      }
+      .curso-content a {
+        margin: 5px 8px 5px 0;
+        padding: 7px 12px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Descubra +</h1>
+
+  <div class="container">
+    <!-- Como Aprender de Forma mais Rápida -->
+    <section class="curso" aria-labelledby="titulo-aprender-rapido">
+      <div class="curso-header">
+        <img
+          src="https://img.freepik.com/vetores-premium/vetor-de-logotipo-educacional_1294175-5206.jpg?semt=ais_hybrid&w=740&q=80"
+          alt="Logo Educacional"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-aprender-rapido">Como Aprender de Forma mais Rápida</h2>
+        <a href="https://www.coursera.org/learn/aprender" target="_blank" rel="noopener noreferrer">Curso (Coursera)</a>
+        <a href="https://www.youtube.com/playlist?list=PL5TJqBvpXQv7Q2lT7L7BrTrh6tgZY872s" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+      </div>
+    </section>
+
+
+   <!-- Windows 10 -->
+<section class="curso" aria-labelledby="titulo-windows10">
+  <div class="curso-header">
+    <img
+      src="https://img.favpng.com/18/3/8/windows-10-logo-png-favpng-nxMCNtEprYMfWs3ruUM6Q3asU.jpg"
+      alt="Logo Windows 10"
+      loading="lazy"
+    />
+  </div>
+  <div class="curso-content">
+    <h2 id="titulo-windows10">Windows 10</h2>
+    <a href="https://www.youtube.com/playlist?list=PL5EmR7zuTn_bGORMWjHODQh_0dJIJ7sFL" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+  </div>
+</section>
+
+
+    <!-- GIMP -->
+    <section class="curso" aria-labelledby="titulo-gimp">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/4/45/The_GIMP_icon_-_gnome.svg"
+          alt="Logo GIMP"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-gimp">GIMP</h2>
+        <a href="https://www.youtube.com/playlist?list=PL9gh4rCqwQSexZR-0jUXxyyTk0YBA2y9A" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+        <a href="https://docs.gimp.org/3.0/pt_BR/getting-started.html" target="_blank" rel="noopener noreferrer">Documentação (pt-BR)</a>
+        <a href="https://www.gimp.org/docs/" target="_blank" rel="noopener noreferrer">Documentação oficial</a>
+      </div>
+    </section>
+
+    <!-- Krita -->
+    <section class="curso" aria-labelledby="titulo-krita">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/7/73/Calligrakrita-base.svg"
+          alt="Logo Krita"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-krita">Krita</h2>
+        <a href="https://www.youtube.com/playlist?list=PLI3TrXKVeJq9qK6IWE1NTwT2KWQwhFiTg" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+        <a href="https://www.youtube.com/playlist?list=PL8fRNo0AOKtckzUo24DNTG8Za5AzYrBJ-" target="_blank" rel="noopener noreferrer">Curso de Animação</a>
+        <a href="https://docs.krita.org/pt_PT/user_manual.html" target="_blank" rel="noopener noreferrer">Documentação</a>
+      </div>
+    </section>
+
+    <!-- Inkscape -->
+    <section class="curso" aria-labelledby="titulo-inkscape">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg"
+          alt="Logo Inkscape"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-inkscape">Inkscape</h2>
+        <a href="https://www.youtube.com/playlist?list=PLRXpT153SXav_D1T-6U02CSHvXgeL1F69" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+        <a href="https://inkscape.org/pt-br/aprender/tutoriais-do-inkscape" target="_blank" rel="noopener noreferrer">Documentação</a>
+      </div>
+    </section>
+
+    <!-- Google Sheets -->
+    <section class="curso" aria-labelledby="titulo-google-sheets">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Google_Sheets_2020_Logo.svg"
+          alt="Logo Google Sheets"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-google-sheets">Google Sheets</h2>
+        <a href="https://www.youtube.com/playlist?list=PLhNntNZaA1VsYXYNI5GVq6NuQ_jCDhmE2" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+      </div>
+    </section>
+
+    <!-- Audacity -->
+    <section class="curso" aria-labelledby="titulo-audacity">
+      <div class="curso-header">
+        <img
+          src="https://raw.githubusercontent.com/audacity/audacity/master/images/Audacity_Logo_large.svg"
+          alt="Logo Audacity"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-audacity">Audacity</h2>
+        <a href="https://www.youtube.com/playlist?list=PLGw1E40BSQnRcYWpALJUqRSEbffNlto6n" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+        <a href="https://support.audacityteam.org/" target="_blank" rel="noopener noreferrer">Documentação</a>
+      </div>
+    </section>
+
+    <!-- Kdenlive -->
+    <section class="curso" aria-labelledby="titulo-kdenlive">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Kdenlive-logo.svg"
+          alt="Logo Kdenlive"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-kdenlive">Kdenlive</h2>
+        <a href="https://www.youtube.com/playlist?list=PL9gh4rCqwQSc0yrETWhe_1ANCJSPtYhj9" target="_blank" rel="noopener noreferrer">Curso (YouTube)</a>
+        <a href="https://docs.kdenlive.org/en/project_and_asset_management.html" target="_blank" rel="noopener noreferrer">Documentação</a>
+      </div>
+    </section>
+
+        <!-- Dragon Bones -->
+    <section class="curso" aria-labelledby="titulo-dragon-bones">
+      <div class="curso-header">
+        <img
+          src="https://dragonbones.github.io/en/img/logo512.png"
+          alt="Logo Dragon Bones"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-dragon-bones">Dragon Bones</h2>
+        <a href="https://www.youtube.com/playlist?list=PLHrisPD42XSs6oNe3L-rx_3ilqXr4F1op" target="_blank" rel="noopener noreferrer">Tutorial 1 (YouTube)</a>
+        <a href="https://www.youtube.com/playlist?list=PLCHBAOWBqXoIMC7nQWg0Q9m2JZwu4JCV5" target="_blank" rel="noopener noreferrer">Tutorial 2 (YouTube)</a>
+        <a href="http://dragonbones.effecthub.com/DBGettingStarted_V2.0_en.html" target="_blank" rel="noopener noreferrer">Tutoriais oficiais</a>
+      </div>
+    </section>
+
+    <!-- Blender -->
+    <section class="curso" aria-labelledby="titulo-blender">
+      <div class="curso-header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg"
+          alt="Logo Blender"
+          loading="lazy"
+        />
+      </div>
+      <div class="curso-content">
+        <h2 id="titulo-blender">Blender 2.8</h2>
+        <a href="https://www.youtube.com/playlist?list=PLfqxF4y9hywpo1HwF4vYqbwAQaAOWRobm" target="_blank" rel="noopener noreferrer">Curso Básico (YouTube)</a>
+        <a href="https://www.youtube.com/playlist?list=PLuGCQAHfIDDsbHImZFJ9XiqwTDNU2UCFY" target="_blank" rel="noopener noreferrer">Modelagem 3D (YouTube)</a>
+        <a href="https://docs.blender.org/manual/pt/2.82/getting_started/index.html" target="_blank" rel="noopener noreferrer">Documentação (pt-BR)</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
+
+
+
+    <section class="curso" aria-labelledby="titulo-dragon-bones">
+      <div class="
